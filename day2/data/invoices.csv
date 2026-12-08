@@ -1,0 +1,11 @@
+invoice_id,invoice_vendor,invoice_amount,invoice_status
+INV-101,ABC Ltd,85000,Pending
+INV-102,XYZ Corp,142500,paid
+INV-103,ABC Ltd,550000,paid
+INV-104,Services Ltd,75000,pending
+INV-105,XYZ Corp,47500,pending
+INV-106,ABC Ltd,120000,pending
+101,services,500000,Paid
+INV-107,Sapphire Services,68000,Pending
+INV-108,Sapphire Services,68000,Pending
+string,string,1,string
