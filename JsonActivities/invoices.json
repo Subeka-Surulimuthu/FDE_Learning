@@ -1,0 +1,42 @@
+[
+  {
+    "status": "Paid",
+    "currency": "INR",
+    "unit_price": "65000.00",
+    "quantity": "2",
+    "item": "Laptop",
+    "invoice_date": "2026-12-01",
+    "customer_name": "Arun Kumar",
+    "invoice_id": "INV-1001"
+  },
+  {
+    "status": "Paid",
+    "currency": "INR",
+    "unit_price": "800.00",
+    "quantity": "5",
+    "item": "Wireless Mouse",
+    "invoice_date": "2026-12-02",
+    "customer_name": "Meera Nair",
+    "invoice_id": "INV-1002"
+  },
+  {
+    "status": "Pending",
+    "currency": "INR",
+    "unit_price": "2500.00",
+    "quantity": "3",
+    "item": "USB-C Hub",
+    "invoice_date": "2026-12-03",
+    "customer_name": "Ravi Patel",
+    "invoice_id": "INV-1003"
+  },
+  {
+    "status": "Paid",
+    "currency": "INR",
+    "unit_price": "18000.00",
+    "quantity": "2",
+    "item": "Monitor",
+    "invoice_date": "2026-12-04",
+    "customer_name": "Priya Sharma",
+    "invoice_id": "INV-1004"
+  }
+]

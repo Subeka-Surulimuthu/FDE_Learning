@@ -1,0 +1,32 @@
+[
+  {
+    "status": "Pending",
+    "currency": "INR",
+    "unit_price": "2500.00",
+    "quantity": "3",
+    "item": "USB-C Hub",
+    "invoice_date": "2026-12-03",
+    "customer_name": "Ravi Patel",
+    "invoice_id": "INV-1003"
+  },
+  {
+    "status": "Paid",
+    "currency": "INR",
+    "unit_price": "18000.00",
+    "quantity": "2",
+    "item": "Monitor",
+    "invoice_date": "2026-12-04",
+    "customer_name": "Priya Sharma",
+    "invoice_id": "INV-1004"
+  },
+  {
+    "status": "Paid",
+    "currency": "INR",
+    "unit_price": 65000.0,
+    "quantity": 2,
+    "item": "Laptop",
+    "invoice_date": "2026-12-01",
+    "customer_name": "Aruf",
+    "invoice_id": "INV-1005"
+  }
+]

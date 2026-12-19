@@ -1,0 +1,6 @@
+invoice_id,customer_name,invoice_date,item,quantity,unit_price,currency,status
+INV-1001,Arun Kumar,2026-12-01,Laptop,2,65000.00,INR,Paid
+INV-1002,Meera Nair,2026-12-02,Wireless Mouse,5,800.00,INR,Paid
+INV-1003,Ravi Patel,2026-12-03,USB-C Hub,3,2500.00,INR,Pending
+INV-1004,Priya Sharma,2026-12-04,Monitor,2,18000.00,INR,Paid
+INV-1005,Karan Singh,2026-12-05,Keyboard,4,3500.00,INR,Pending
